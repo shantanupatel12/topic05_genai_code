@@ -1,0 +1,5 @@
+Product notes about seat billing.
+
+New seats are charged on a pro rata basis for the current month.
+Removing a seat takes effect at the next billing cycle.
+Guest users do not consume a paid seat.

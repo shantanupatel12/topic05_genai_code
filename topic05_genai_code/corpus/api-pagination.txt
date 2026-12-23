@@ -1,0 +1,5 @@
+Product notes about API pagination.
+
+List endpoints now use cursor pagination instead of page numbers.
+The default page size is 50 records and the maximum is 200.
+Clients that send page numbers receive an error, so this is a breaking change.

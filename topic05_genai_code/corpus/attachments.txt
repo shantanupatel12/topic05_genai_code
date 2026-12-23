@@ -1,0 +1,5 @@
+Product notes about file attachments.
+
+The maximum attachment size is 100 MB per file.
+Uploaded files are scanned for malware before download is allowed.
+Image previews are generated for PNG and JPEG files.

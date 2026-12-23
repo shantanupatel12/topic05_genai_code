@@ -1,0 +1,5 @@
+Product notes about Python SDK.
+
+Version 3 of the Python SDK requires Python 3.10 or newer.
+The SDK retries idempotent requests 3 times by default.
+The old client class was removed, which breaks existing imports.

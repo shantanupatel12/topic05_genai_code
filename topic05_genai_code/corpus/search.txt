@@ -1,0 +1,5 @@
+Product notes about search.
+
+Search now covers task comments and attachment names.
+Filters can be saved and shared with other members.
+Results are limited to records the user is allowed to see.

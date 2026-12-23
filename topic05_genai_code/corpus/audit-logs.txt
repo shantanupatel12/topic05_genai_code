@@ -1,0 +1,5 @@
+Product notes about audit logs.
+
+Audit logs record sign-ins, permission changes and exports.
+Audit log entries are kept for 365 days on the enterprise plan.
+Logs can be streamed to an external monitoring system.

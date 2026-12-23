@@ -1,0 +1,5 @@
+Product notes about calendar sync.
+
+Calendar sync sends due dates to external calendars.
+Sync runs every 15 minutes.
+Changes made in the external calendar are not copied back.

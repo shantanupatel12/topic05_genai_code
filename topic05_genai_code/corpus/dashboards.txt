@@ -1,0 +1,5 @@
+Product notes about dashboards.
+
+Dashboards support up to 12 widgets each.
+Widgets refresh every 5 minutes.
+Dashboards can be shared as read-only links inside the workspace.

@@ -1,0 +1,5 @@
+Product notes about single sign-on.
+
+Single sign-on now supports SAML 2.0 and OpenID Connect providers.
+Only workspace owners can enable single sign-on for a workspace.
+Password login stays available for 14 days after single sign-on is enabled.

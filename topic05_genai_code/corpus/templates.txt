@@ -1,0 +1,5 @@
+Product notes about project templates.
+
+Any project can be saved as a template.
+Templates keep task structure and assignee roles but not comments.
+Administrators can restrict who publishes templates.

@@ -1,0 +1,5 @@
+Product notes about invoices.
+
+Invoices are generated on the first day of each month.
+Administrators can download invoices as PDF files from the billing page.
+A purchase order number can be added to every invoice.

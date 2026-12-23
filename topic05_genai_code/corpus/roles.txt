@@ -1,0 +1,5 @@
+Product notes about roles and permissions.
+
+Custom roles can be built from 24 separate permissions.
+The viewer role cannot edit or delete any record.
+Role changes take effect at the next request without a new sign-in.

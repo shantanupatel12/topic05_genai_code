@@ -1,0 +1,5 @@
+Product notes about webhooks.
+
+Webhooks are signed with an HMAC SHA-256 header.
+Failed webhook deliveries are retried 5 times with exponential backoff.
+Developers can replay any delivery from the last 7 days.

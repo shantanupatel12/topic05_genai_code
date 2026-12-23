@@ -1,0 +1,5 @@
+Product notes about JavaScript SDK.
+
+The JavaScript SDK now ships with TypeScript type definitions.
+Every method returns a promise instead of accepting a callback.
+The package size was reduced to 42 KB.

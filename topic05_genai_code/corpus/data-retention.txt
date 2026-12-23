@@ -1,0 +1,5 @@
+Product notes about data retention.
+
+Deleted projects are kept for 30 days before permanent removal.
+Retention periods can be set from 90 days to 7 years.
+Legal holds override every retention rule.

@@ -1,0 +1,5 @@
+Product notes about notifications.
+
+Users can mute notifications for individual projects.
+Email digests are sent daily at 8 in the morning local time.
+Mentions always trigger a notification even in muted projects.

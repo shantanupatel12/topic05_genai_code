@@ -1,0 +1,5 @@
+Product notes about accessibility.
+
+All main screens can be operated with the keyboard alone.
+A high contrast theme is available in personal settings.
+Screen reader labels were added to every form field.

@@ -1,0 +1,5 @@
+Product notes about chat integration.
+
+The chat integration posts task updates to a selected channel.
+Users can create a task from any chat message.
+Workspace administrators must approve the integration before use.

@@ -1,0 +1,5 @@
+Product notes about data export.
+
+Workspace data can be exported as CSV or JSON.
+Export links expire 24 hours after they are created.
+Only administrators can start a full workspace export.

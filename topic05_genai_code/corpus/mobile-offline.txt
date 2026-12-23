@@ -1,0 +1,5 @@
+Product notes about mobile offline mode.
+
+The mobile app now lets users view and edit tasks while offline.
+Offline edits sync automatically when the connection returns.
+Attachments larger than 25 MB are not stored for offline use.

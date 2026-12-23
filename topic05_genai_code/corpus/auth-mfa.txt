@@ -1,0 +1,5 @@
+Product notes about multi-factor authentication.
+
+Multi-factor authentication supports authenticator apps and security keys.
+SMS codes are no longer accepted as a second factor.
+Each user receives 8 recovery codes during enrolment.

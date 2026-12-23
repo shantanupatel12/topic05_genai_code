@@ -1,0 +1,5 @@
+Product notes about API rate limits.
+
+The API allows 600 requests per minute for each access token.
+Requests over the limit receive HTTP status 429 with a retry header.
+Bulk endpoints count as 5 requests against the rate limit.
